@@ -1,0 +1,554 @@
+1.HOMEPAGE
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giridhara Software Services</title>
+    <link rel="icon" type="image/x-icon" href="./favicon.ico">
+</head>
+<body>
+    <header>
+    <img src="https://media.licdn.com/dms/image/v2/D560BAQEJnYkC_FJ-9g/company-logo_200_200/B56ZpStoRBKAAI-/0/1762324285293/giridhara_software_services_pvt_ltd_logo?e=2147483647&v=beta&t=ZmyyJcSwoMol6J8SbcegnUr7Tajb39IJ53J3HDiRsoQ" alt="GSS Logo" width="150" height="100">
+    <h1>Giridhara Software Services</h1>
+    <p><q><em><b>Your partner for powerful web & mobile development.</b></em></q></p>
+    <hr>
+    <nav>
+        <a href="Job_listing.html">Jobs</a>&nbsp&nbsp&nbsp|&nbsp&nbsp&nbsp   
+        <a href="Job_details_page.html">Job Details</a>&nbsp&nbsp&nbsp|&nbsp&nbsp&nbsp 
+        <a href="Job_application_form.html">Job Application Form</a> &nbsp&nbsp&nbsp|&nbsp&nbsp&nbsp 
+        <a href="FAQ_page.html">FAQ's</a> &nbsp&nbsp&nbsp|&nbsp&nbsp&nbsp  
+        <a href="Contact_page.html">Contact</a> &nbsp&nbsp&nbsp|&nbsp&nbsp&nbsp  
+        <a href="Thank_you_page.html">Thank you</a> <br />
+    </nav>
+</header>
+<hr>
+<main>
+    <section>
+        <h2><strong><u>About</u> :</strong></h2>
+        <p>Giridhara Software Services is a Bengaluru‑based full‑stack software development company specializing in high‑quality web development, cross‑platform mobile app development, backend services, API development, cloud architecture, and technical support.</p>
+        <p>Since 2012, the company has partnered with startups and established brands worldwide, delivering customized, affordable, and user‑focused digital solutions. With deep expertise in technologies like .NET, PHP Laravel, Angular, and Xamarin, Giridhara Software Services is committed to quality, transparency, and long-term client success.</p>
+    </section>
+<br />
+    <figure>
+        <figcaption><strong>We the team of GSS</strong></figcaption>
+        <img src="https://content.jdmagicbox.com/v2/comp/bangalore/h2/080pxx80.xx80.180503160537.i2h2/catalogue/giridhara-software-services-pvt-ltd-mahadevapura-bangalore-software-companies-19l37dgkpm.jpg" alt="GSS" width="500" height="300">
+    </figure>
+<br />
+<hr>
+    <section>
+        <h2><strong><u>Featured Roles</u> :</strong></h2>
+        <dl>
+            <dt id="Frontend"><em><strong>Frontend Developer</strong></em></dt>
+            <dd>A Frontend Developer is responsible for building the visual and interactive parts of a website or application. They turn design mockups into real web pages using HTML, CSS, and JavaScript, ensuring the site looks good, loads fast, and works smoothly on all devices.</dd>
+            <br />
+            <dt id="Backend"><em><strong>Backend Developer</strong></em></dt>
+            <dd>A Backend Developer is responsible for building and maintaining the server‑side logic, databases, APIs, and system integrations that power a website or application. They ensure the system is secure, scalable, and performs efficiently.</dd>
+             <br />
+            <dt id="Designer"><em><strong>Designer</strong></em></dt>
+            <dd>A Designer is responsible for creating visual concepts and designs that communicate the company’s brand, improve user experience, and support digital and print requirements. They transform ideas into visually appealing layouts, graphics, and interfaces.</dd>
+            </dd>
+        </dl>
+    </section>
+<hr>
+    <section>
+        <h2><strong><u>How we hire</u> ?</strong></h2>
+        <h3>Giridhara Software Services Hiring Process for Freshers :</h3>
+        <p>Different rounds of hiring include:</p>
+        <ul>
+             <li>Round 1: Aptitude Test</li>
+             <li>Round 2: Communication Skills</li>
+             <li>Round 3:Technical Theory & Logical Test</li>
+             <li>Round 4:Technical Task</li>
+             <li>Round 5:Technical Face – to – Face Interview</li>
+             <li>Round 6: HR Interview</li>  
+        </ul>
+    </section>
+</main>
+<hr>
+<footer>
+    <h3>Giridhara Software Services Pvt. Ltd.</h3>
+    <p><strong>Great Team for your Great Business</strong></p>
+    <p><strong>For Navigation :</strong></p>
+    <nav>
+        <ul>
+        <li><a href="Job_listing.html">Jobs</a></li><br />  
+        <li><a href="Job_details_page.html">Job Details</a></li><br /> 
+        <li><a href="Job_application_form.html">Job Application Form</a></li><br />  
+        <li><a href="FAQ_page.html">FAQ's</a></li><br />  
+        <li><a href="Contact_page.html">Contact</a></li><br />   
+        <li><a href="Thank_you_page.html">Thank you</a></li><br />
+        </ul>
+    </nav>
+    <h3>Address :</h3>
+    <p>Bangalore Office:- 2211, 2212, 2210, 2nd Floor, Block-B, Ardente Office One, Hoodi, Bengaluru, Karnataka 560048.</p>
+    <a href="Homepage.html" target="_top">Go Top</a>
+<hr>
+<blockquote>Copyright © 2026 | Reserved by GSS Tech.in</blockquote>
+</footer>
+</body>
+</html>
+
+
+
+2.JOB_LISTING
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job List</title>
+    <link rel="icon" type="image/x-icon" href="./favicon.ico">
+</head>
+<body>
+    <header>
+        <h1>Open Positions</h1>
+    </header>
+    
+    <main>
+        <a href="Homepage.html">Back to Homepage</a>
+        <br />
+        <br />
+        <form action="/search" method="get">
+    <label for="search-input">Search:</label>
+    <input list="suggestions" name="query" id="search-input" placeholder="Search topics...">
+    
+    <!-- The datalist provides the preset options -->
+    <datalist id="suggestions">
+        <option value="Frontend Developer">
+        <option value="Backend Developer">
+        <option value="Designer">
+    </datalist>
+
+    <button type="submit">Search</button>
+</form>
+
+    <section>
+        <h2>How to Apply ?</h2>
+        <p>Go through the following steps:</p>
+        <ol>
+            <li>Check the open positions from the below table -<q>Open Positions</q>.</li>
+            <li>For an open postion check the <a href="Job_details_page.html">Job Details Page</a> to habe a better understanding of the positon.</li>
+            <li>Fill the application form using <a href="Job_application_form.html">Application Form</a> link.</li>
+            <li>For further questions refer <a href="FAQ_page.html">FAQ Section</a></li>
+        </ol>
+    </section>
+    <section>
+        <h2>Current open positions</h2>
+    <table border="1">
+  <caption> <strong><em>Open Positions</em></strong> </caption>
+  <tr>
+    <th>Job Title</th>
+    <th>Location</th>
+    <th>Job Type</th>
+    <th>View Details</th>
+  </tr>
+  <tr>
+    <td>Frontend Developer</td>
+    <td>Bangalore</td>
+    <td>Full-time</td>
+    <td><a href="Homepage.html#Frontend">View Details</td>
+  </tr>
+  <tr>
+    <td>Backend Developer</td>
+    <td>Chennai</td>
+    <td>Remote</td>
+    <td><a href="Homepage.html#Backend">View Details</td>
+  <tr>
+    <td>Designer</td>
+    <td>Hyderabad</td>
+    <td>Remote</td>
+    <td><a href="Homepage.html#Designer">View Details</td>
+  </tr>
+</table>
+</section>
+<br />
+<aside>
+    <p><strong><em><mark>Hiring Principles</mark></em></strong></p>
+    <ul>
+        <li>Equal Opportunity:We hire purely based on skills, merit, and cultural fit.</li>
+        <li>Transparency: Candidates are kept informed at each hiring stage.</li>
+        <li>Confidentiality: All candidate data is handled securely and used only for recruitment purposes.</li>
+        <li>Quality First: Priority is given to skill, attitude, and learning ability over degrees or years of experience.</li>
+    </ul>
+</aside>
+</main>
+</body>
+</html>
+
+
+
+
+
+3.<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Details</title>
+    <link rel="icon" type="image/x-icon" href="./favicon.ico">
+</head>
+<body>
+    <header>
+        <h1>Frontend Developer</h1>
+        <h2>Role</h2>
+        <p>We are looking for a skilled Frontend Developer to build and enhance our company website and web applications. You will work closely with designers, backend developers, and product teams to create responsive, high‑performance, and user‑friendly interfaces.</p>
+    </header>
+    <hr>
+    <main>
+        <section>
+            <h2>Responsibilities</h2>
+            <ul>
+                <li>Develop responsive web pages using HTML, CSS, JavaScript.</li>
+                <li>Convert UI/UX designs from Figma/Adobe XD into functional interfaces.</li>
+                <li>Build reusable components using modern frameworks such as React, Angular, or Vue.</li>
+                <li>Ensure cross‑browser compatibility and pixel‑perfect implementation.</li>
+                <li>Optimize pages for speed, performance, and SEO.</li>
+                <li>Collaborate with backend developers to integrate APIs.</li>
+                <li>Continuously test, debug, and improve frontend code.</li>
+                <li>Maintain website security and follow best coding practices.</li>
+            </ul>
+        </section>
+        <hr>
+        <section>
+            <h2>Requirements</h2>
+            <ol>
+                <li>Strong command of HTML5, CSS3, JavaScript (ES6+).</li>
+                <li>Experience with at least one framework (React/Angular/Vue).</li>
+                <li>Understanding of responsive design, accessibility standards, and UI/UX principles.</li>
+                <li>Knowledge of Git and version control workflows.</li>
+                <li>Familiarity with browser debugging tools.</li>
+            </ol>
+        </section>
+        <hr>
+        <section>
+            <h2>Salaries & Benefits</h2>
+             <table border="1">
+                <tr>
+                    <th>Category Details</th>
+                    <th>Location</th>
+                </tr>
+                <tr>
+                    <td><strong>Position</strong></td>
+                    <td>Frontend Developer</td>
+                </tr>
+                <tr>
+                    <td><strong>Experience Level</strong></td>
+                    <td>1-3 years</td>
+                <tr>
+                    <td><strong>Monthly Salary (INR)</strong></td>
+                    <td>₹35,000 – ₹65,000</td>
+                </tr>
+                 <tr>
+                    <td><strong>Annual CTC (INR)</strong></td>
+                    <td>₹4.2 LPA – ₹7.8 LPA</td>
+                </tr>
+                 <tr>
+                    <td><strong>Bonuses</strong></td>
+                    <td>Performance-based bonus (annual or quarterly)</td>
+                </tr>
+                <caption><strong><em>Salaries and Benefits</em></strong> </caption>
+                </table>
+        </section>
+        <br />
+        <figure>
+            <img src="https://media.licdn.com/dms/image/v2/C5622AQHIEBM2RBaTaA/feedshare-shrink_800/feedshare-shrink_800/0/1672122529638?e=2147483647&amp;v=beta&amp;t=-TP9KV7-R77EiPrey4hUYM0RwvHAx2fCBvoem-wOmWA" alt="GSS Front End Developers" width="500" height="350">
+            <figcaption>Our hardworking Frontend Developers</figcaption>
+        </figure>
+    </main>
+    <hr>
+    <footer>
+        <h3><mark>To Apply for above role:</mark></h3>
+        <p>Please click on the below link to apply.</p>
+        <a href="Job_application_form.html">Apply</a> <br />
+        <br />
+        <a href="Homepage.html">Back to Homepage</a> &nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp
+        <a href="Job_details_page.html" target="_top">Back to Top</a> 
+    </footer>
+</body>
+</html>
+
+
+
+4.JOB APPLICATION FORM
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Application Form</title>
+    <link rel="icon" type="image/x-icon" href="./favicon.ico">
+</head>
+<body>
+    <header>
+        <h1>Job Application Form</h1>
+        <p>Please fill the below details. Ensure that the details provided are true and correct.</p>
+    </header>
+    <main>
+          <form action="Thank_you_page.html" method="get"> 
+            <fieldset> 
+                <legend><h2><mark>Personal Information</mark></h2></legend>
+                <label for="fullname"><strong>Full Name :</strong></label>
+                <input id="fullname" type="text" name="fullname" placeholder="Enter your full name" required><br />
+                <br />
+                <label for="email"><strong>Email :</strong></label>
+                <input id="email" type="text" name="email" placeholder="example@email.com" required><br />
+                <br />
+                <label for="phone_no"><strong>Phone Number:</strong></label>
+                <input id="phone_no" type="text" name="phone" placeholder="123-456-7890"required><br />
+                <br />
+                <label for="Linkedin"><strong>LinkedIn link :</strong></label>
+                <input id="Linkedin" type="url" name="link" placeholder="Enter your LinkedIn link" required><br />
+                <br />
+                <label for="city"><strong>Current City :</strong></label>
+                <input id="city" type="text" name="current city" placeholder="Enter your current city"required><br />
+                <br />
+                <label for="preference"><strong>Relocation Preference :</strong></label>
+                <input id="preference" name="preference" type="radio" required>Yes
+                <input id="preference" name="preference" type="radio">No<br />
+            <br />
+            </fieldset> 
+            <fieldset>
+                <legend><h2><mark>Job & Availability Details</mark></h2></legend>
+                <label for="position"><strong>Position the applicant is applying for :</strong></label>
+                <input id="position" type="text" name="positon" placeholder="Enter role" required><br />
+                <br />
+                <label for="experience"><strong>Total years of experience :</strong></label>
+                <input id="experience" type="number" name="experience" placeholder="Enter a number" required><br />
+                <br />
+                <label for="date"><strong>Earliest start date :</strong></label>
+                <input id="date" type="date" name="date" required><br />
+                <br />
+                <label for="preference"><strong>Employment preference :</strong></label>
+                <select id="preference" name="preference" required>
+                <option value="--Choose Preference">--Choose Preference--</option>
+                <option value="internship">Internship</option>
+                <option value="full-time">Full-time</option>
+                <option value="contract">Contract</option>
+                </select><br />
+                <br />
+                <label for="salary"><strong>Expected salary(optional) :</strong></label>
+                <input id="salary" type="number" name="salary"><br />
+                <br />
+                <label for="work_preference"><strong>Employment preference :</strong></label>
+                <select id="work_preference" name="preference" required>
+                <option value="--Choose Preference">--Choose Preference--</option>
+                <option value="remote">Remote</option>
+                <option value="hybrid">Hybrid</option>
+                <option value="on-site">On-site</option>
+                </select><br />
+                <br />
+            </fieldset>
+            <fieldset>
+                <legend><h2><mark>Document Uploads</mark></h2></legend>
+                <label for="resume"><strong>Upload Resume</strong></label>
+                <input id="resume" type="file" name="resume" required><br />
+                <br />
+                <label for="cover_letter"><strong>Upload Cover Letter (optional)</strong></label>
+                <input id="cover_letter" type="file" name="letter"><br />
+                <br />
+                <label for="portfolio"><strong>Upload Portfolio files (optional)</strong></label>
+                <input id="portfolio" type="file" name="portfolio" multiple><br />
+                <br />
+                <label for="confirmation">
+                <input id="confirmation" type="checkbox" name="acknowledge" required>
+                I acknowledge that the above provided information is correct
+                </label><br />
+                <br />
+            </fieldset>
+            <fieldset>
+                <legend><h2><mark>Skills & Fit</mark></h2></legend>
+                <label for="skill_summary"><strong>Summarize Skills</strong> (in detailed)</label><br />
+                <br />
+                <textarea id="skill_summary" name="summary" rows="10" cols="30">Summarize your skills here...
+                </textarea><br />
+                <br />
+                <label for="rating"><strong>Self-Rating (1 to 5)</strong></label>
+                <input type="range" id="rating" name="rating" min="1" max="5" step="1" value="3"><br />
+                <br />
+                <label for="skill_set"><strong>Select the skills</strong>(which you know)</label><br />
+                <input name="skill1" type="checkbox" id="skill_set" required>HTML<br />
+                <input name="skill2" type="checkbox" id="skill_set">CSS<br />
+                <input name="skill3" type="checkbox" id="skill_set">JavaScript<br />
+                <input name="skill4" type="checkbox" id="skill_set">React<br />   
+                <br />
+                <label for="availability"><strong>Confirm your availability :</strong></label>
+                <input id="availability" type="date" name="availability" required><br />
+                <br />
+            </fieldset>
+            <br />
+            <button type="submit">Submit Application</button> &nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp
+            <button type="reset">Reset</button>
+        </form>
+    </main>
+    <br />
+    </fieldset>
+    <a href="Homepage.html">Back to Homepage</a> &nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp
+    <a href="Job_application_form.html" target="_top">Back to Top</a>
+</body>
+</html>
+
+
+5. FAO's
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ's</title>
+    <link rel="icon" type="image/x-icon" href="./favicon.ico">
+</head>
+<body>
+    <header>
+        <h1><em>Frequently Asked Questions(FAQ's)</em></h1>
+    </header>
+    <main>
+        <details>
+            <summary>1. How long does the hiring process take?</summary>
+            <p>Our hiring process usually takes 1–2 weeks, depending on interview rounds, candidate availability, and the urgency of the role.</p>
+        </details>
+        <br />
+        <details>
+            <summary>2. Do you offer remote opportunities?</summary>
+            <p>Yes, we offer remote and hybrid opportunities, depending on the role, project requirements, and team collaboration needs.</p>
+        </details>
+         <br />
+        <details>
+            <summary>3. What skills do you look for in software developers?</summary>
+        <p>We typically look for strong problem‑solving skills, coding fundamentals, experience with relevant technologies (e.g., JavaScript, .NET, Java, Python), and a good understanding of system design and clean coding practices.</p>
+        </details>
+         <br />
+        <details>
+            <summary>4. Do candidates need a computer science degree?</summary>
+            <p>A degree is preferred but not mandatory. We value practical experience, portfolios, GitHub contributions, and real‑world projects more than formal education.</p>
+        </details>
+         <br />
+        <details>
+            <summary>5. What does the interview process include?</summary>
+            <p>Our hiring process usually includes: <ul>
+                <li>Resume screening</li>
+                <li>Technical test or coding challenge</li>
+                <li>Technical interview</li>
+                <li>HR/culture fit discussion</li>
+            </ul>
+            Some senior roles may include system design or architecture interviews.</p>
+        </details>
+         <br />
+        <details>
+            <summary>6. Do you hire freshers or interns?</summary>
+            <p>Yes. We hire freshers based on their technical ability, problem‑solving skills, and willingness to learn. Internships may convert to full‑time roles based on performance.</p>
+        </details>
+         <br />
+        <details>
+            <summary>7. What technologies should I know before applying?</summary>
+            <p>This depends on the role, but commonly:
+                <ul>
+                    <li>Frontend: HTML, CSS, JavaScript, React/Angular/Vue</li>
+                    <li>Backend: Node.js, .NET, Java, Python, databases</li>
+                    <li>Full‑stack: Combination of frontend & backend</li>
+                </ul>
+                The job description will list required skills.</p>
+        </details>
+         <br />
+        <details>
+            <summary>8. What does the work culture look like?</summary>
+            <p>Most IT startups offer a collaborative, fast‑paced, and learning‑focused environment. Teamwork, communication, and ownership are key expectations.</p>
+        </details>
+         <br />
+        <details>
+            <summary>9. Do you provide training for new hires?</summary>
+            <p>Yes. We offer onboarding sessions, mentorship, and internal training to help new employees adapt to tools, workflows, and coding standards.</p>
+        </details>
+    </main>
+    <aside>
+        <h3><mark>NOTE:</mark></h3>
+        <p><em>Most applications are reviewed within <strong>3–5 business days</strong>. If additional time is needed due to high application volume or multiple interview rounds, our team will keep you informed throughout the process</em></p>
+    </aside>
+    <a href="Homepage.html">Back to Homepage</a> &nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp
+    <a href="Job_application_form.html" target="_top">Back to Top</a>
+</body>
+</html>
+
+
+6.CONTACT
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <link rel="icon" type="image/x-icon" href="./favicon.ico">
+</head>
+<body>
+    <header>
+        <h1>Contact Details</h1>
+    </header>
+    <main>
+        <p><strong>HR Email :</strong> hr@gss.mail.com </p>
+        <p><strong>HR Phone Number :</strong> 1234567890</p>
+        <p><strong>Office Address :</strong><br />
+            Bangalore Office:- <br />
+            2211, 2212, 2210, <br />
+            2nd Floor, Block-B, <br />
+            Ardente Office One, <br />
+            Hoodi, Bengaluru, <br />
+            Karnataka 560048.</p>
+        <fieldset>
+            <legend><em><strong><mark>Enquiry Form</mark> :</strong></em></legend>
+            <form action="Thank_you_page.html" method="get">
+                <label for="name"><strong>Name :</strong></label>
+                <input type="text" id="name" name="name" required><br />
+                <br />
+                <label for="email"><strong>Email :</strong></label>
+                <input type="text" name="email" id="email"><br />
+                <br />
+                <label for="reason"><strong>Reason for Contacting :</strong></label><br />
+                <br />
+                <textarea id="reason" name="reason" rows="10" cols="30">Write here...
+                </textarea><br />
+                <br />
+                <label for="message"><strong>Message :</strong></label><br />
+                <br />
+                <textarea id="message" name="message" rows="10" cols="30">Write your message here...
+                </textarea><br />
+                <br />
+                <button type="submit">Submit</button> &nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp
+                <button type="reset">Reset<Form></Form></button>
+                <br />
+            </form>
+        </fieldset>       
+        <aside>
+           <p><strong><em>Response Time Information</em></strong></p>
+           <p>We aim to review all applications within 3–5 business days. In cases of higher application volume or additional evaluation steps, responses may take slightly longer. Applicants will be notified promptly if extended processing time is expected.</p>
+        </aside>
+    </main>
+    <footer>
+        <a href="Homepage.html">Back to Homepage</a> &nbsp&nbsp&nbsp&nbsp&nbsp&nbsp&nbsp
+        <a href="Contact_page.html" target="_top">Back to Top</a> 
+    </footer>
+</body>
+</html>
+
+
+7. THANKYOU
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thank You</title>
+    <link rel="icon" type="image/x-icon" href="./favicon.ico">
+</head>
+<body>
+    <h1><q>Thank you! Your submission has been received.</q></h1>
+    <img src="https://png.pngtree.com/png-clipart/20250104/original/pngtree-happy-thumbs-up-emoji-png-image_19402500.png" alt="Happy for your response" width="300" height="300">    
+</body>
+</html>
+
+

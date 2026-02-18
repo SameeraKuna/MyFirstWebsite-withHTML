@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job List</title>
+    <link rel="icon" type="image/x-icon" href="./favicon.ico">
+</head>
+<body>
+    <header>
+        <h1>Open Positions</h1>
+    </header>
+    
+    <main>
+        <a href="Homepage.html">Back to Homepage</a>
+        <br />
+        <br />
+        <form action="/search" method="get">
+    <label for="search-input">Search:</label>
+    <input list="suggestions" name="query" id="search-input" placeholder="Search topics...">
+    
+    <!-- The datalist provides the preset options -->
+    <datalist id="suggestions">
+        <option value="Frontend Developer">
+        <option value="Backend Developer">
+        <option value="Designer">
+    </datalist>
+
+    <button type="submit">Search</button>
+</form>
+
+    <section>
+        <h2>How to Apply ?</h2>
+        <p>Go through the following steps:</p>
+        <ol>
+            <li>Check the open positions from the below table -<q>Open Positions</q>.</li>
+            <li>For an open postion check the <a href="Job_details_page.html">Job Details Page</a> to habe a better understanding of the positon.</li>
+            <li>Fill the application form using <a href="Job_application_form.html">Application Form</a> link.</li>
+            <li>For further questions refer <a href="FAQ_page.html">FAQ Section</a></li>
+        </ol>
+    </section>
+    <section>
+        <h2>Current open positions</h2>
+    <table border="1">
+  <caption> <strong><em>Open Positions</em></strong> </caption>
+  <tr>
+    <th>Job Title</th>
+    <th>Location</th>
+    <th>Job Type</th>
+    <th>View Details</th>
+  </tr>
+  <tr>
+    <td>Frontend Developer</td>
+    <td>Bangalore</td>
+    <td>Full-time</td>
+    <td><a href="Homepage.html#Frontend">View Details</td>
+  </tr>
+  <tr>
+    <td>Backend Developer</td>
+    <td>Chennai</td>
+    <td>Remote</td>
+    <td><a href="Homepage.html#Backend">View Details</td>
+  <tr>
+    <td>Designer</td>
+    <td>Hyderabad</td>
+    <td>Remote</td>
+    <td><a href="Homepage.html#Designer">View Details</td>
+  </tr>
+</table>
+</section>
+<br />
+<aside>
+    <p><strong><em><mark>Hiring Principles</mark></em></strong></p>
+    <ul>
+        <li>Equal Opportunity:We hire purely based on skills, merit, and cultural fit.</li>
+        <li>Transparency: Candidates are kept informed at each hiring stage.</li>
+        <li>Confidentiality: All candidate data is handled securely and used only for recruitment purposes.</li>
+        <li>Quality First: Priority is given to skill, attitude, and learning ability over degrees or years of experience.</li>
+    </ul>
+</aside>
+</main>
+</body>
+</html>
